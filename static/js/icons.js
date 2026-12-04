@@ -1,6 +1,6 @@
 // Inline references to the SVG sprite in static/icons.svg. Icons are decorative
 // (aria-hidden): every icon sits next to a visible text label.
-import { ASSET_VERSION } from './version.js?v=mx8yf4pv';
+import { ASSET_VERSION } from './version.js?v=mx9b1qga';
 
 export const SPRITE = `/static/icons.svg?v=${ASSET_VERSION}`;
 
