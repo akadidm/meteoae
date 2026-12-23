@@ -1,7 +1,7 @@
 // Value formatters for browser-rendered views (the forecast view). Shared by
 // the build and the browser. Browser-safe: no Node imports.
-import { esc } from './esc.js?v=mxze2h0i';
-import { icon, weatherIconName, windArrow } from './icons.js?v=mxze2h0i';
+import { esc } from './esc.js?v=mxzqp2r6';
+import { icon, weatherIconName, windArrow } from './icons.js?v=mxzqp2r6';
 
 export const pad = (n) => String(n).padStart(2, '0');
 
