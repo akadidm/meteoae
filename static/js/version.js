@@ -1,1 +1,1 @@
-export const ASSET_VERSION = "my2yo47q";
+export const ASSET_VERSION = "my3baolh";
