@@ -1,1 +1,1 @@
-export const ASSET_VERSION = "my53tsql";
+export const ASSET_VERSION = "my5ggg0s";
