@@ -4,10 +4,10 @@
 // (static/js/forecast.js re-renders it for the reader's clock, refreshes it from
 // Open-Meteo when the snapshot is old, and switches the day shown), so both
 // produce identical markup. Browser-safe: no Node imports.
-import { SPRITE } from './icons.js?v=my4e3z1o';
-import { esc } from './esc.js?v=my4e3z1o';
-import { icon, windArrow, weatherIconName } from './icons.js?v=my4e3z1o';
-import { fmt, pad } from './view-format.js?v=my4e3z1o';
+import { SPRITE } from './icons.js?v=my53tsql';
+import { esc } from './esc.js?v=my53tsql';
+import { icon, windArrow, weatherIconName } from './icons.js?v=my53tsql';
+import { fmt, pad } from './view-format.js?v=my53tsql';
 
 // Open-Meteo counts a request as (variables / 10) x (days / 14) calls per
 // location: these 32 variables over 15 days cost about 3.5 calls.
