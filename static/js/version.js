@@ -1,1 +1,1 @@
-export const ASSET_VERSION = "mydbdkwn";
+export const ASSET_VERSION = "myee6sni";
